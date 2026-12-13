@@ -3,6 +3,12 @@
 <img src="assets/banner.svg" alt="wildstream-guardian" width="100%"/>
 
 </div>
+<div align="center">
+
+[![線上試用 Live Demo](https://img.shields.io/badge/線上試用-Live_Demo-0d4f5e?style=for-the-badge&logo=githubpages&logoColor=white)](https://tewei02.github.io/wildstream-guardian/)
+
+</div>
+
 
 **Language:** [![English](https://img.shields.io/badge/English-English-blue?style=flat-square)](README.en.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-%E4%B8%AD%E6%96%87%E7%89%88-blue?style=flat-square)](README.md)
 
